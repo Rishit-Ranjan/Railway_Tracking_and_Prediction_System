@@ -1,0 +1,278 @@
+[
+  {
+    "id": "tr-12301",
+    "number": "12301",
+    "name": "Rajdhani Express",
+    "type": "Train",
+    "currentStationIndex": 1,
+    "speedKmph": 95,
+    "lastUpdated": "2026-06-15T11:11:52.588Z",
+    "scheduleDelayMinutes": 20,
+    "weather": "Clear",
+    "congestion": "Medium",
+    "activeSignalsStopCount": 1,
+    "status": "Running",
+    "stations": [
+      {
+        "name": "New Delhi (NDLS)",
+        "distanceKm": 0,
+        "scheduledArrival": "--:--",
+        "scheduledDeparture": "16:55",
+        "platform": "16"
+      },
+      {
+        "name": "Kanpur Central (CNB)",
+        "distanceKm": 440,
+        "scheduledArrival": "21:35",
+        "scheduledDeparture": "21:40",
+        "platform": "5"
+      },
+      {
+        "name": "Prayagraj Jn. (PRYJ)",
+        "distanceKm": 630,
+        "scheduledArrival": "23:55",
+        "scheduledDeparture": "23:57",
+        "platform": "6"
+      },
+      {
+        "name": "Deen Dayal Up. (DDU)",
+        "distanceKm": 783,
+        "scheduledArrival": "01:50",
+        "scheduledDeparture": "02:00",
+        "platform": "2"
+      },
+      {
+        "name": "Patna Junction (PNBE)",
+        "distanceKm": 990,
+        "scheduledArrival": "04:40",
+        "scheduledDeparture": "04:50",
+        "platform": "1"
+      },
+      {
+        "name": "Howrah Junction (HWH)",
+        "distanceKm": 1450,
+        "scheduledArrival": "09:55",
+        "scheduledDeparture": "--:--",
+        "platform": "9"
+      }
+    ]
+  },
+  {
+    "id": "tr-12002",
+    "number": "12002",
+    "name": "Shatabdi Express",
+    "type": "Train",
+    "currentStationIndex": 2,
+    "speedKmph": 105,
+    "lastUpdated": "2026-06-15T11:11:52.589Z",
+    "scheduleDelayMinutes": 5,
+    "weather": "Foggy",
+    "congestion": "Low",
+    "activeSignalsStopCount": 0,
+    "status": "Running",
+    "stations": [
+      {
+        "name": "New Delhi (NDLS)",
+        "distanceKm": 0,
+        "scheduledArrival": "--:--",
+        "scheduledDeparture": "06:00",
+        "platform": "1"
+      },
+      {
+        "name": "Mathura Junction (MTJ)",
+        "distanceKm": 141,
+        "scheduledArrival": "07:20",
+        "scheduledDeparture": "07:22",
+        "platform": "2"
+      },
+      {
+        "name": "Agra Cantt (AGC)",
+        "distanceKm": 195,
+        "scheduledArrival": "07:50",
+        "scheduledDeparture": "07:55",
+        "platform": "1"
+      },
+      {
+        "name": "Gwalior Jn. (GWL)",
+        "distanceKm": 313,
+        "scheduledArrival": "09:23",
+        "scheduledDeparture": "09:25",
+        "platform": "4"
+      },
+      {
+        "name": "Jhansi Junction (VGLJ)",
+        "distanceKm": 411,
+        "scheduledArrival": "10:45",
+        "scheduledDeparture": "10:53",
+        "platform": "3"
+      },
+      {
+        "name": "Bhopal Junction (BPL)",
+        "distanceKm": 703,
+        "scheduledArrival": "14:40",
+        "scheduledDeparture": "--:--",
+        "platform": "2"
+      }
+    ]
+  },
+  {
+    "id": "tr-12952",
+    "number": "12952",
+    "name": "Mumbai Rajdhani",
+    "type": "Train",
+    "currentStationIndex": 0,
+    "speedKmph": 0,
+    "lastUpdated": "2026-06-15T11:11:52.589Z",
+    "scheduleDelayMinutes": 0,
+    "weather": "Clear",
+    "congestion": "Low",
+    "activeSignalsStopCount": 0,
+    "status": "Scheduled",
+    "stations": [
+      {
+        "name": "New Delhi (NDLS)",
+        "distanceKm": 0,
+        "scheduledArrival": "--:--",
+        "scheduledDeparture": "16:55",
+        "platform": "3"
+      },
+      {
+        "name": "Kota Junction (KOTA)",
+        "distanceKm": 465,
+        "scheduledArrival": "21:30",
+        "scheduledDeparture": "21:40",
+        "platform": "1"
+      },
+      {
+        "name": "Ratlam Junction (RTM)",
+        "distanceKm": 731,
+        "scheduledArrival": "00:42",
+        "scheduledDeparture": "00:45",
+        "platform": "4"
+      },
+      {
+        "name": "Vadodara Junction (BRC)",
+        "distanceKm": 992,
+        "scheduledArrival": "03:40",
+        "scheduledDeparture": "03:50",
+        "platform": "2"
+      },
+      {
+        "name": "Surat (ST)",
+        "distanceKm": 1122,
+        "scheduledArrival": "05:13",
+        "scheduledDeparture": "05:18",
+        "platform": "1"
+      },
+      {
+        "name": "Mumbai Central (MMCT)",
+        "distanceKm": 1386,
+        "scheduledArrival": "08:35",
+        "scheduledDeparture": "--:--",
+        "platform": "5"
+      }
+    ]
+  },
+  {
+    "id": "bs-501",
+    "number": "COACH-501",
+    "name": "Deccan Express Shuttle",
+    "type": "Bus",
+    "currentStationIndex": 1,
+    "speedKmph": 52,
+    "lastUpdated": "2026-06-15T11:11:52.589Z",
+    "scheduleDelayMinutes": 15,
+    "weather": "Rainy",
+    "congestion": "High",
+    "activeSignalsStopCount": 2,
+    "status": "Running",
+    "stations": [
+      {
+        "name": "Pune Bus Station",
+        "distanceKm": 0,
+        "scheduledArrival": "--:--",
+        "scheduledDeparture": "07:00",
+        "platform": "Bay 4"
+      },
+      {
+        "name": "Lonavala Bypass",
+        "distanceKm": 65,
+        "scheduledArrival": "08:10",
+        "scheduledDeparture": "08:15",
+        "platform": "Bay 1"
+      },
+      {
+        "name": "Panvel Highway",
+        "distanceKm": 115,
+        "scheduledArrival": "09:20",
+        "scheduledDeparture": "09:25",
+        "platform": "Bay 2"
+      },
+      {
+        "name": "Vashi Highway",
+        "distanceKm": 140,
+        "scheduledArrival": "10:00",
+        "scheduledDeparture": "10:05",
+        "platform": "Bay 3"
+      },
+      {
+        "name": "Mumbai Dadar TT",
+        "distanceKm": 165,
+        "scheduledArrival": "10:45",
+        "scheduledDeparture": "--:--",
+        "platform": "Bay B"
+      }
+    ]
+  },
+  {
+    "id": "bs-202",
+    "number": "LINE-202",
+    "name": "Coastal Express Hopper",
+    "type": "Bus",
+    "currentStationIndex": 0,
+    "speedKmph": 0,
+    "lastUpdated": "2026-06-15T11:11:52.589Z",
+    "scheduleDelayMinutes": 0,
+    "weather": "Clear",
+    "congestion": "Low",
+    "activeSignalsStopCount": 0,
+    "status": "Scheduled",
+    "stations": [
+      {
+        "name": "Goa Kadamba Bus Stand",
+        "distanceKm": 0,
+        "scheduledArrival": "--:--",
+        "scheduledDeparture": "09:00",
+        "platform": "Bay A"
+      },
+      {
+        "name": "Mapusa Halt",
+        "distanceKm": 15,
+        "scheduledArrival": "09:30",
+        "scheduledDeparture": "09:35",
+        "platform": "Halt 1"
+      },
+      {
+        "name": "Sawantwadi Transit",
+        "distanceKm": 60,
+        "scheduledArrival": "10:50",
+        "scheduledDeparture": "10:55",
+        "platform": "Bay 2"
+      },
+      {
+        "name": "Kudal Road",
+        "distanceKm": 90,
+        "scheduledArrival": "11:45",
+        "scheduledDeparture": "11:50",
+        "platform": "Halt 2"
+      },
+      {
+        "name": "Ratnagiri Depo",
+        "distanceKm": 230,
+        "scheduledArrival": "14:30",
+        "scheduledDeparture": "--:--",
+        "platform": "Bay 1"
+      }
+    ]
+  }
+]
